@@ -27,15 +27,15 @@ Screenshots are taken from a real local run (backend on `:3000`, frontend on `:4
 
 ### 1. Join screen — pick a username
 
-![Devspace join screen — enter a username to join the shared room](docs/screenshots/01-join-screen.png)
+![Devspace join screen — enter a username to join the shared room](https://raw.githubusercontent.com/chitranshsingh01/Devspace/main/docs/screenshots/01-join-screen.png)
 
 ### 2. Shared editor — two users, one document
 
-![Devspace editor — Monaco editor with the online-users sidebar](docs/screenshots/02-editor.png)
+![Devspace editor — Monaco editor with the online-users sidebar](https://raw.githubusercontent.com/chitranshsingh01/Devspace/main/docs/screenshots/02-editor.png)
 
 ### 3. Live collaboration — the same text in both windows
 
-![Devspace live collaboration — text typed by Alice appears in Bob's editor](docs/screenshots/03-collaboration.png)
+![Devspace live collaboration — text typed by Alice appears in Bob's editor](https://raw.githubusercontent.com/chitranshsingh01/Devspace/main/docs/screenshots/03-collaboration.png)
 
 > Screenshots live in [`docs/screenshots/`](docs/screenshots/). If you re-run the app and the UI changes, re-capture them — see [Re-capturing screenshots](#re-capturing-screenshots).
 
